@@ -322,7 +322,7 @@
                 </div>
                 
                 <div class="card card-design-interface">
-                    <img src="img/2.jpg" alt="">
+                    <img src="img/2.JPG" alt="">
                     <div class="card-description"></div>
                     <div class="card-author">Autor: Gonzales Olarte Hellen</div>
                 </div>
@@ -334,89 +334,89 @@
                 </div>
 
                 <div class="card card-design-interface">
-                    <img src="img/4.jpg" alt="">
+                    <img src="img/4.JPG" alt="">
                     <div class="card-description"></div>
                     <div class="card-author">Autor:Gonzales Olarte Hellen</div>
                 </div>
 
                 <div class="card card-design-interface">
-                    <img src="img/5.jpg" alt="">
+                    <img src="img/5.JPG" alt="">
                     <div class="card-description"></div>
                     <div class="card-author">Autor: Gonzales Olarte Hellen</div>
                 </div>
 
                 <div class="card card-design-interface">
-                    <img src="img/6.jpg" alt=".">
+                    <img src="img/6.JPG" alt=".">
                     <div class="card-description"></div>
                     <div class="card-author">Autor: Canga Valencia Bianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/7.jpg" alt=".">
+                    <img src="img/7.JPG" alt=".">
                     <div class="card-description"></div>
                     <div class="card-author">Autor: Canga Valencia Bianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/8.jpg" alt=".">
+                    <img src="img/8.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Canga Valencia Bianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/9.jpg" alt=".">
+                    <img src="img/9.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Canga Valencia Bianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/10.jpg" alt=".">
+                    <img src="img/10.JPG" alt=".">
                     <div class="card-description">..</div>
                     <div class="card-author">Autor: Canga Valencia Bianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/11.jpg" alt=".">
+                    <img src="img/11.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vasquez Cortes Vianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/12.jpg" alt=".">
+                    <img src="img/12.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vasquez Cortes Vianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/13.jpg" alt=".">
+                    <img src="img/13.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vasquez Cortes Vianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/14.jpg" alt=".">
+                    <img src="img/14.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vasquez Cortes Vianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/15.jpg" alt=".">
+                    <img src="img/15.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vasquez Cortes Vianka</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/16.jpg" alt=".">
+                    <img src="img/16.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vargas Toral Josué</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/17.jpg" alt=".">
+                    <img src="img/17.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vargas Toral Josué</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/18.jpg" alt=".">
+                    <img src="img/18.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vargas Toral Josué</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/19.jpg" alt=".">
+                    <img src="img/19.PG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vargas Toral Josué</div>
                 </div>
                 <div class="card card-design-interface">
-                    <img src="img/20.jpg" alt=".">
+                    <img src="img/20.JPG" alt=".">
                     <div class="card-description">.</div>
                     <div class="card-author">Autor: Vargas Toral Josué</div>
                 </div>
